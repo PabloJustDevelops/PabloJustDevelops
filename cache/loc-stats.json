@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:58:47+00:00",
+ "generated_at": "2026-12-01T22:18:55+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -38,7 +38,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 260,
+   "commits": 261,
    "deletions": 2004,
    "full_at": "2026-11-23T14:08:28+00:00",
    "mine": 115
@@ -79,11 +79,11 @@
    "mine": 3
   },
   "PabloJustDevelops/dotfiles": {
-   "additions": 419279,
-   "commits": 332,
-   "deletions": 25550,
+   "additions": 420651,
+   "commits": 349,
+   "deletions": 26120,
    "full_at": "2026-11-24T14:38:00+00:00",
-   "mine": 332
+   "mine": 349
   },
   "PabloJustDevelops/file-organizer-cli": {
    "additions": 275069,
@@ -100,11 +100,11 @@
    "mine": 47
   },
   "PabloJustDevelops/gns3-toolkit": {
-   "additions": 58765,
-   "commits": 182,
-   "deletions": 3470,
+   "additions": 58901,
+   "commits": 185,
+   "deletions": 3480,
    "full_at": "2026-11-26T13:37:26+00:00",
-   "mine": 182
+   "mine": 185
   },
   "PabloJustDevelops/hermes-skills-windows": {
    "additions": 29219,
@@ -255,14 +255,14 @@
   },
   "openai/codex": {
    "additions": 0,
-   "commits": 14366,
+   "commits": 14476,
    "deletions": 0,
    "full_at": "2026-11-27T13:41:22+00:00",
    "mine": 0
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 10785,
+   "commits": 10878,
    "deletions": 0,
    "full_at": "2026-11-27T13:40:16+00:00",
    "mine": 0

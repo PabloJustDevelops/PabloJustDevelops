@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:00:24+00:00",
+ "generated_at": "2026-12-06T12:57:19+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -38,7 +38,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 264,
+   "commits": 265,
    "deletions": 2004,
    "full_at": "2026-11-23T14:08:28+00:00",
    "mine": 115
@@ -79,11 +79,11 @@
    "mine": 3
   },
   "PabloJustDevelops/dotfiles": {
-   "additions": 424016,
-   "commits": 380,
-   "deletions": 27003,
+   "additions": 426151,
+   "commits": 390,
+   "deletions": 27521,
    "full_at": "2026-11-24T14:38:00+00:00",
-   "mine": 380
+   "mine": 390
   },
   "PabloJustDevelops/file-organizer-cli": {
    "additions": 275069,
@@ -255,14 +255,14 @@
   },
   "openai/codex": {
    "additions": 0,
-   "commits": 14728,
+   "commits": 14746,
    "deletions": 0,
    "full_at": "2026-11-27T13:41:22+00:00",
    "mine": 0
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 11153,
+   "commits": 11272,
    "deletions": 0,
    "full_at": "2026-11-27T13:40:16+00:00",
    "mine": 0

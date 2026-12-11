@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:48:37+00:00",
+ "generated_at": "2026-12-11T21:05:35+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -13,6 +13,13 @@
    "commits": 19,
    "deletions": 0,
    "full_at": "2026-11-23T14:08:22+00:00",
+   "mine": 0
+  },
+  "NousResearch/hermes-agent": {
+   "additions": 0,
+   "commits": 87420,
+   "deletions": 0,
+   "full_at": "2026-12-11T21:05:25+00:00",
    "mine": 0
   },
   "PabloJustDevelops/Automata-Core-App": {
@@ -38,7 +45,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 266,
+   "commits": 267,
    "deletions": 2004,
    "full_at": "2026-11-23T14:08:28+00:00",
    "mine": 115
@@ -79,11 +86,11 @@
    "mine": 3
   },
   "PabloJustDevelops/dotfiles": {
-   "additions": 426792,
-   "commits": 406,
-   "deletions": 27960,
+   "additions": 517630,
+   "commits": 462,
+   "deletions": 64259,
    "full_at": "2026-11-24T14:38:00+00:00",
-   "mine": 406
+   "mine": 462
   },
   "PabloJustDevelops/file-organizer-cli": {
    "additions": 275069,
@@ -105,6 +112,13 @@
    "deletions": 3480,
    "full_at": "2026-11-26T13:37:26+00:00",
    "mine": 185
+  },
+  "PabloJustDevelops/hermes-agent": {
+   "additions": 0,
+   "commits": 83778,
+   "deletions": 0,
+   "full_at": "2026-12-11T21:05:35+00:00",
+   "mine": 0
   },
   "PabloJustDevelops/hermes-skills-windows": {
    "additions": 29219,
@@ -148,6 +162,27 @@
    "full_at": "2026-11-25T13:58:23+00:00",
    "mine": 68
   },
+  "PabloJustDevelops/nimbo": {
+   "additions": 1565,
+   "commits": 2,
+   "deletions": 1,
+   "full_at": "2026-12-11T20:32:40+00:00",
+   "mine": 2
+  },
+  "PabloJustDevelops/notebook-connector": {
+   "additions": 2652,
+   "commits": 1,
+   "deletions": 0,
+   "full_at": "2026-12-11T20:32:40+00:00",
+   "mine": 1
+  },
+  "PabloJustDevelops/notebooklm-mcp": {
+   "additions": 26,
+   "commits": 161,
+   "deletions": 3,
+   "full_at": "2026-12-11T20:32:43+00:00",
+   "mine": 1
+  },
   "PabloJustDevelops/nx-workspace-testing": {
    "additions": 45209,
    "commits": 5,
@@ -156,11 +191,11 @@
    "mine": 5
   },
   "PabloJustDevelops/pablo-portfolio": {
-   "additions": 16186,
-   "commits": 40,
-   "deletions": 2518,
+   "additions": 16742,
+   "commits": 43,
+   "deletions": 2662,
    "full_at": "2026-11-25T13:58:23+00:00",
-   "mine": 38
+   "mine": 41
   },
   "PabloJustDevelops/packetly": {
    "additions": 95149,
@@ -253,16 +288,23 @@
    "full_at": "2026-11-28T12:46:03+00:00",
    "mine": 0
   },
+  "m4yk3ldev/notebooklm-mcp": {
+   "additions": 0,
+   "commits": 160,
+   "deletions": 0,
+   "full_at": "2026-12-11T20:32:43+00:00",
+   "mine": 0
+  },
   "openai/codex": {
    "additions": 0,
-   "commits": 14771,
+   "commits": 15098,
    "deletions": 0,
    "full_at": "2026-11-27T13:41:22+00:00",
    "mine": 0
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 11414,
+   "commits": 11632,
    "deletions": 0,
    "full_at": "2026-11-27T13:40:16+00:00",
    "mine": 0

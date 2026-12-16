@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:04:52+00:00",
+ "generated_at": "2026-12-16T15:08:43+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -17,7 +17,7 @@
   },
   "NousResearch/hermes-agent": {
    "additions": 0,
-   "commits": 89801,
+   "commits": 90101,
    "deletions": 0,
    "full_at": "2026-12-11T21:05:25+00:00",
    "mine": 0
@@ -45,7 +45,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 271,
+   "commits": 272,
    "deletions": 2004,
    "full_at": "2026-11-23T14:08:28+00:00",
    "mine": 115
@@ -93,11 +93,11 @@
    "mine": 29
   },
   "PabloJustDevelops/dotfiles": {
-   "additions": 519264,
-   "commits": 487,
-   "deletions": 64949,
+   "additions": 519582,
+   "commits": 491,
+   "deletions": 65018,
    "full_at": "2026-11-24T14:38:00+00:00",
-   "mine": 487
+   "mine": 491
   },
   "PabloJustDevelops/file-organizer-cli": {
    "additions": 275069,
@@ -212,11 +212,11 @@
    "mine": 37
   },
   "PabloJustDevelops/pista-moodle": {
-   "additions": 911,
-   "commits": 1,
-   "deletions": 0,
+   "additions": 988,
+   "commits": 2,
+   "deletions": 1,
    "full_at": "2026-12-16T00:04:31+00:00",
-   "mine": 1
+   "mine": 2
   },
   "PabloJustDevelops/practica-pytest-github": {
    "additions": 89,
@@ -311,14 +311,14 @@
   },
   "openai/codex": {
    "additions": 0,
-   "commits": 15301,
+   "commits": 15336,
    "deletions": 0,
    "full_at": "2026-11-27T13:41:22+00:00",
    "mine": 0
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 11922,
+   "commits": 12005,
    "deletions": 0,
    "full_at": "2026-11-27T13:40:16+00:00",
    "mine": 0

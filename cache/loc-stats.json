@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:30:39+00:00",
+ "generated_at": "2026-12-16T00:04:52+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -17,7 +17,7 @@
   },
   "NousResearch/hermes-agent": {
    "additions": 0,
-   "commits": 88641,
+   "commits": 89801,
    "deletions": 0,
    "full_at": "2026-12-11T21:05:25+00:00",
    "mine": 0
@@ -45,7 +45,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 270,
+   "commits": 271,
    "deletions": 2004,
    "full_at": "2026-11-23T14:08:28+00:00",
    "mine": 115
@@ -86,18 +86,18 @@
    "mine": 3
   },
   "PabloJustDevelops/de-memoria": {
-   "additions": 29597,
-   "commits": 24,
-   "deletions": 2718,
+   "additions": 34004,
+   "commits": 29,
+   "deletions": 2915,
    "full_at": "2026-12-13T18:53:15+00:00",
-   "mine": 24
+   "mine": 29
   },
   "PabloJustDevelops/dotfiles": {
-   "additions": 518708,
-   "commits": 479,
-   "deletions": 64940,
+   "additions": 519264,
+   "commits": 487,
+   "deletions": 64949,
    "full_at": "2026-11-24T14:38:00+00:00",
-   "mine": 479
+   "mine": 487
   },
   "PabloJustDevelops/file-organizer-cli": {
    "additions": 275069,
@@ -211,6 +211,13 @@
    "full_at": "2026-11-25T13:58:23+00:00",
    "mine": 37
   },
+  "PabloJustDevelops/pista-moodle": {
+   "additions": 911,
+   "commits": 1,
+   "deletions": 0,
+   "full_at": "2026-12-16T00:04:31+00:00",
+   "mine": 1
+  },
   "PabloJustDevelops/practica-pytest-github": {
    "additions": 89,
    "commits": 5,
@@ -304,14 +311,14 @@
   },
   "openai/codex": {
    "additions": 0,
-   "commits": 15208,
+   "commits": 15301,
    "deletions": 0,
    "full_at": "2026-11-27T13:41:22+00:00",
    "mine": 0
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 11869,
+   "commits": 11922,
    "deletions": 0,
    "full_at": "2026-11-27T13:40:16+00:00",
    "mine": 0

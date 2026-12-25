@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:13:23+00:00",
+ "generated_at": "2026-12-25T11:22:39+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -17,7 +17,7 @@
   },
   "NousResearch/hermes-agent": {
    "additions": 0,
-   "commits": 95172,
+   "commits": 95410,
    "deletions": 0,
    "full_at": "2026-12-11T21:05:25+00:00",
    "mine": 0
@@ -45,7 +45,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 280,
+   "commits": 281,
    "deletions": 2004,
    "full_at": "2026-12-24T11:13:22+00:00",
    "mine": 115
@@ -96,7 +96,7 @@
    "additions": 5264,
    "commits": 3,
    "deletions": 40,
-   "full_at": "2026-11-24T14:37:45+00:00",
+   "full_at": "2026-12-25T11:22:20+00:00",
    "mine": 3
   },
   "PabloJustDevelops/de-memoria": {
@@ -107,25 +107,25 @@
    "mine": 29
   },
   "PabloJustDevelops/dotfiles": {
-   "additions": 530028,
-   "commits": 543,
+   "additions": 530062,
+   "commits": 544,
    "deletions": 67604,
-   "full_at": "2026-11-24T14:38:00+00:00",
-   "mine": 543
+   "full_at": "2026-12-25T11:22:39+00:00",
+   "mine": 544
   },
   "PabloJustDevelops/file-organizer-cli": {
    "additions": 275069,
    "commits": 38,
    "deletions": 86127,
-   "full_at": "2026-11-24T14:37:46+00:00",
+   "full_at": "2026-12-25T11:22:21+00:00",
    "mine": 32
   },
   "PabloJustDevelops/gigabyte-g5-kc-driver-keyboard": {
-   "additions": 75896,
-   "commits": 54,
-   "deletions": 39977,
-   "full_at": "2026-11-24T14:37:46+00:00",
-   "mine": 47
+   "additions": 86749,
+   "commits": 63,
+   "deletions": 68176,
+   "full_at": "2026-12-25T11:22:21+00:00",
+   "mine": 56
   },
   "PabloJustDevelops/gns3-toolkit": {
    "additions": 58901,
@@ -152,21 +152,21 @@
    "additions": 29219,
    "commits": 5,
    "deletions": 237,
-   "full_at": "2026-11-24T14:37:45+00:00",
+   "full_at": "2026-12-25T11:22:20+00:00",
    "mine": 5
   },
   "PabloJustDevelops/hermes-skins": {
    "additions": 2209,
    "commits": 5,
    "deletions": 924,
-   "full_at": "2026-11-24T14:37:45+00:00",
+   "full_at": "2026-12-25T11:22:20+00:00",
    "mine": 5
   },
   "PabloJustDevelops/landing-fo": {
    "additions": 91393,
    "commits": 18,
    "deletions": 598,
-   "full_at": "2026-11-24T14:37:45+00:00",
+   "full_at": "2026-12-25T11:22:21+00:00",
    "mine": 15
   },
   "PabloJustDevelops/llm-guardrail": {
@@ -219,11 +219,11 @@
    "mine": 5
   },
   "PabloJustDevelops/obsidian-brain": {
-   "additions": 7801,
-   "commits": 13,
-   "deletions": 1222,
+   "additions": 28810,
+   "commits": 24,
+   "deletions": 2915,
    "full_at": "2026-12-24T11:13:11+00:00",
-   "mine": 13
+   "mine": 24
   },
   "PabloJustDevelops/pablo-portfolio": {
    "additions": 16742,
@@ -339,14 +339,14 @@
   },
   "openai/codex": {
    "additions": 0,
-   "commits": 15708,
+   "commits": 15729,
    "deletions": 0,
    "full_at": "2026-11-27T13:41:22+00:00",
    "mine": 0
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 13223,
+   "commits": 13333,
    "deletions": 0,
    "full_at": "2026-11-27T13:40:16+00:00",
    "mine": 0

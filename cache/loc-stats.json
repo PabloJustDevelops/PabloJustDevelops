@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:22:39+00:00",
+ "generated_at": "2026-12-26T10:50:47+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -17,7 +17,7 @@
   },
   "NousResearch/hermes-agent": {
    "additions": 0,
-   "commits": 95410,
+   "commits": 95692,
    "deletions": 0,
    "full_at": "2026-12-11T21:05:25+00:00",
    "mine": 0
@@ -45,7 +45,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 281,
+   "commits": 282,
    "deletions": 2004,
    "full_at": "2026-12-24T11:13:22+00:00",
    "mine": 115
@@ -180,14 +180,14 @@
    "additions": 31004,
    "commits": 12,
    "deletions": 162,
-   "full_at": "2026-11-25T13:58:22+00:00",
+   "full_at": "2026-12-26T10:50:43+00:00",
    "mine": 12
   },
   "PabloJustDevelops/nexis": {
    "additions": 25626,
    "commits": 73,
    "deletions": 747,
-   "full_at": "2026-11-25T13:58:23+00:00",
+   "full_at": "2026-12-26T10:50:44+00:00",
    "mine": 68
   },
   "PabloJustDevelops/nimbo": {
@@ -215,7 +215,7 @@
    "additions": 45209,
    "commits": 5,
    "deletions": 36,
-   "full_at": "2026-11-25T13:58:21+00:00",
+   "full_at": "2026-12-26T10:50:42+00:00",
    "mine": 5
   },
   "PabloJustDevelops/obsidian-brain": {
@@ -229,14 +229,14 @@
    "additions": 16742,
    "commits": 43,
    "deletions": 2662,
-   "full_at": "2026-11-25T13:58:23+00:00",
+   "full_at": "2026-12-26T10:50:43+00:00",
    "mine": 41
   },
   "PabloJustDevelops/packetly": {
    "additions": 95149,
    "commits": 37,
    "deletions": 24313,
-   "full_at": "2026-11-25T13:58:23+00:00",
+   "full_at": "2026-12-26T10:50:43+00:00",
    "mine": 37
   },
   "PabloJustDevelops/pista-moodle": {
@@ -250,7 +250,7 @@
    "additions": 89,
    "commits": 5,
    "deletions": 3,
-   "full_at": "2026-11-25T13:58:21+00:00",
+   "full_at": "2026-12-26T10:50:42+00:00",
    "mine": 5
   },
   "PabloJustDevelops/reformashgalbacete": {
@@ -339,14 +339,14 @@
   },
   "openai/codex": {
    "additions": 0,
-   "commits": 15729,
+   "commits": 15731,
    "deletions": 0,
    "full_at": "2026-11-27T13:41:22+00:00",
    "mine": 0
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 13333,
+   "commits": 13391,
    "deletions": 0,
    "full_at": "2026-11-27T13:40:16+00:00",
    "mine": 0

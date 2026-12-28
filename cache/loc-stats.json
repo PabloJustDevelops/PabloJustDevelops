@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:59:02+00:00",
+ "generated_at": "2026-12-28T12:53:22+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -17,7 +17,7 @@
   },
   "NousResearch/hermes-agent": {
    "additions": 0,
-   "commits": 96034,
+   "commits": 97790,
    "deletions": 0,
    "full_at": "2026-12-11T21:05:25+00:00",
    "mine": 0
@@ -45,7 +45,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 283,
+   "commits": 284,
    "deletions": 2004,
    "full_at": "2026-12-24T11:13:22+00:00",
    "mine": 115
@@ -75,7 +75,7 @@
    "additions": 0,
    "commits": 84,
    "deletions": 0,
-   "full_at": "2026-11-28T12:46:04+00:00",
+   "full_at": "2026-12-28T12:51:40+00:00",
    "mine": 0
   },
   "PabloJustDevelops/agent-workflow": {
@@ -107,11 +107,11 @@
    "mine": 29
   },
   "PabloJustDevelops/dotfiles": {
-   "additions": 530172,
-   "commits": 550,
+   "additions": 530173,
+   "commits": 551,
    "deletions": 67618,
    "full_at": "2026-12-25T11:22:39+00:00",
-   "mine": 550
+   "mine": 551
   },
   "PabloJustDevelops/file-organizer-cli": {
    "additions": 275069,
@@ -140,6 +140,13 @@
    "deletions": 7,
    "full_at": "2026-12-18T10:22:44+00:00",
    "mine": 14
+  },
+  "PabloJustDevelops/gym-pwa": {
+   "additions": 21203,
+   "commits": 16,
+   "deletions": 799,
+   "full_at": "2026-12-28T12:51:39+00:00",
+   "mine": 16
   },
   "PabloJustDevelops/hermes-agent": {
    "additions": 0,
@@ -306,21 +313,21 @@
    "additions": 566,
    "commits": 1,
    "deletions": 0,
-   "full_at": "2026-11-26T13:37:24+00:00",
+   "full_at": "2026-12-28T12:51:39+00:00",
    "mine": 1
   },
   "PabloJustDevelops/typesafe-sandbox": {
    "additions": 10908,
    "commits": 27,
    "deletions": 334,
-   "full_at": "2026-11-26T13:37:25+00:00",
+   "full_at": "2026-12-28T12:51:39+00:00",
    "mine": 27
   },
   "PabloJustDevelops/v3_proyectoVozVistaApps": {
    "additions": 1385,
    "commits": 6,
    "deletions": 6,
-   "full_at": "2026-11-26T13:37:24+00:00",
+   "full_at": "2026-12-28T12:51:39+00:00",
    "mine": 6
   },
   "QuantGeekDev/docker-mcp": {
@@ -339,21 +346,21 @@
   },
   "m4yk3ldev/notebooklm-mcp": {
    "additions": 0,
-   "commits": 160,
+   "commits": 161,
    "deletions": 0,
    "full_at": "2026-12-11T20:32:43+00:00",
    "mine": 0
   },
   "openai/codex": {
    "additions": 0,
-   "commits": 15824,
+   "commits": 15841,
    "deletions": 0,
    "full_at": "2026-11-27T13:41:22+00:00",
    "mine": 0
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 13662,
+   "commits": 13901,
    "deletions": 0,
    "full_at": "2026-11-27T13:40:16+00:00",
    "mine": 0

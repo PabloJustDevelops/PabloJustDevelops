@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:16:11+00:00",
+ "generated_at": "2026-12-30T11:37:36+00:00",
  "repos": {
   "CommandCodeAI/command-code": {
    "additions": 0,
@@ -17,7 +17,7 @@
   },
   "NousResearch/hermes-agent": {
    "additions": 0,
-   "commits": 99495,
+   "commits": 100369,
    "deletions": 0,
    "full_at": "2026-12-11T21:05:25+00:00",
    "mine": 0
@@ -45,7 +45,7 @@
   },
   "PabloJustDevelops/PabloJustDevelops": {
    "additions": 7834,
-   "commits": 285,
+   "commits": 286,
    "deletions": 2004,
    "full_at": "2026-12-24T11:13:22+00:00",
    "mine": 115
@@ -107,11 +107,11 @@
    "mine": 29
   },
   "PabloJustDevelops/dotfiles": {
-   "additions": 530297,
-   "commits": 553,
-   "deletions": 67619,
+   "additions": 530309,
+   "commits": 555,
+   "deletions": 284779,
    "full_at": "2026-12-25T11:22:39+00:00",
-   "mine": 553
+   "mine": 555
   },
   "PabloJustDevelops/file-organizer-cli": {
    "additions": 275069,
@@ -233,11 +233,11 @@
    "mine": 24
   },
   "PabloJustDevelops/pablo-portfolio": {
-   "additions": 16742,
-   "commits": 43,
-   "deletions": 2662,
+   "additions": 16886,
+   "commits": 49,
+   "deletions": 2830,
    "full_at": "2026-12-26T10:50:43+00:00",
-   "mine": 41
+   "mine": 45
   },
   "PabloJustDevelops/packetly": {
    "additions": 95149,
@@ -360,7 +360,7 @@
   },
   "rlaope/oh-my-hermes": {
    "additions": 0,
-   "commits": 14207,
+   "commits": 14294,
    "deletions": 0,
    "full_at": "2026-12-29T12:16:11+00:00",
    "mine": 0
